@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffffff"><meta name="description" content="X.L.N.C Gadgets. Quality technology, thoughtfully selected. Excellence at what we do.">
+  <title>X.L.N.C Gadgets | Excellence at what we do</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">A better way to shop technology <span>•</span> Carefully selected gadgets. Reliable service.</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="X.L.N.C Gadgets home"><img src="assets/xlnc-logo.jpg" alt="X.L.N.C Enterprise logo"><span><b>X.L.N.C</b><small>GADGETS</small></span></a>
+    <nav class="desktop-nav"><a href="#shop">Shop</a><a href="#shop" data-filter-link="Audio">Audio</a><a href="#shop" data-filter-link="Accessories">Accessories</a><a href="#why-us">Why X.L.N.C</a></nav>
+    <div class="header-actions"><button class="icon-btn search-toggle" aria-label="Search products">⌕</button><button class="text-btn account-open">Account</button><button class="cart-button" id="cart-open">Bag <span id="cart-count">0</span></button><button class="mobile-menu" id="mobile-menu" aria-label="Open menu">☰</button></div>
+  </header>
+  <main id="home">
+    <section class="hero wrap">
+      <div class="hero-copy"><div class="eyebrow"><i></i> TECHNOLOGY, THOUGHTFULLY SELECTED</div><h1>Good tech.<br><em>Better living.</em></h1><p>Discover everyday essentials and standout gadgets selected to make work, play and everything in between feel effortless.</p><div class="hero-actions"><a class="btn btn-dark" href="#shop">Explore the collection <span>↗</span></a><a class="quiet-link" href="#why-us">Why shop with us?</a></div><div class="hero-proof"><div class="proof-avatars"><span>XL</span><span>NC</span><span>+</span></div><div><b>Excellence at what we do</b><small>Quality products. Service that matters.</small></div></div></div>
+      <div class="hero-visual"><div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div><div class="hero-image"><img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=1100&q=90" alt="Premium wireless headphones"></div><div class="floating-note note-top"><span class="note-dot"></span> Curated tech essentials</div><div class="floating-note note-bottom"><b>01 / 04</b><span>Find your next favourite</span></div></div>
+    </section>
+    <section class="trust-strip"><div><b>01</b><span>Thoughtful selection</span></div><div><b>02</b><span>Clear product details</span></div><div><b>03</b><span>Order updates</span></div><div><b>04</b><span>Customer-first support</span></div></section>
+    <section class="shop-section wrap" id="shop">
+      <div class="section-heading"><div><div class="eyebrow">THE COLLECTION</div><h2>Find your next <em>favourite.</em></h2><p>Useful tech, considered details, and products worth discovering.</p></div><a class="quiet-link desktop-only" href="#shop" id="view-all">View all products ↗</a></div>
+      <div class="shop-toolbar"><div class="category-tabs" id="category-tabs"><button class="active" data-category="All">All products</button><button data-category="Audio">Audio</button><button data-category="Mobile">Mobile</button><button data-category="Accessories">Accessories</button><button data-category="Smart home">Smart home</button></div><div class="sort-wrap"><span id="result-count">8 products</span><select id="sort-select" aria-label="Sort products"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select></div></div>
+      <div class="product-grid" id="product-grid"></div>
+    </section>
+    <section class="editorial wrap" id="why-us"><div class="editorial-image"><img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=85" alt="Modern workspace with technology"></div><div class="editorial-copy"><div class="eyebrow">THE X.L.N.C STANDARD</div><h2>Technology should work <em>beautifully.</em></h2><p>We believe shopping for gadgets should feel simple. That means clear information, considered recommendations and a buying experience that respects your time.</p><div class="standard-list"><div><span>01</span><p><b>Quality over noise</b><small>Products selected with usefulness in mind.</small></p></div><div><span>02</span><p><b>Clarity at every step</b><small>Know what you are buying and what happens next.</small></p></div><div><span>03</span><p><b>Service beyond checkout</b><small>Keep up with your order from your account.</small></p></div></div><div class="signature">X.L.N.C GADGETS <span>EXCELLENCE AT WHAT WE DO</span></div></div></section>
+    <section class="newsletter"><div class="wrap newsletter-inner"><div><div class="eyebrow">STAY IN THE KNOW</div><h2>Good finds, delivered.</h2><p>Get updates when new gadgets land in the collection.</p></div><form id="newsletter-form"><input type="email" placeholder="Your email address" required><button class="btn btn-dark">Keep me updated ↗</button></form></div></section>
+  </main>
+  <footer><div class="wrap footer-inner"><a class="brand footer-brand" href="#home"><img src="assets/xlnc-logo.jpg" alt=""><span><b>X.L.N.C</b><small>GADGETS</small></span></a><p>Excellence at what we do.</p><div><a href="#shop">Shop</a><a href="#why-us">Our standard</a><a href="mailto:hello@xlncgadgets.com">Contact</a></div><small>© <span id="year"></span> X.L.N.C Gadgets. All rights reserved.</small></div></footer>
+  <div class="overlay" id="overlay"></div>
+  <aside class="drawer" id="cart-drawer" aria-label="Shopping bag"><div class="drawer-head"><div><small>YOUR SELECTION</small><h3>Your bag <span id="drawer-count">(0)</span></h3></div><button class="close-btn" data-close>×</button></div><div class="drawer-content" id="cart-items"></div><div class="drawer-foot"><div class="subtotal"><span>Subtotal</span><b id="cart-subtotal">₦0</b></div><p>Delivery details are confirmed before your order is placed.</p><button class="btn btn-dark full" id="checkout-btn">Continue to checkout ↗</button><small class="demo-note">Demo store. No real payment will be collected.</small></div></aside>
+  <section class="modal" id="account-modal"><button class="close-btn modal-close" data-close>×</button><div id="account-content"></div></section>
+  <section class="modal product-modal" id="product-modal"><button class="close-btn modal-close" data-close>×</button><div id="product-detail"></div></section>
+  <section class="modal checkout-modal" id="checkout-modal"><button class="close-btn modal-close" data-close>×</button><div id="checkout-content"></div></section>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body></html>
