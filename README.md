@@ -25,3 +25,9 @@ The product names, prices, ratings, descriptions and specs are sample catalogue 
 - Baymard Institute electronics UX research: scannable specifications, comparison support, complete product imagery, transparent checkout, and usable account/order self-service.
 
 This project borrows general usability patterns, not another retailer's brand identity or proprietary page designs.
+
+
+## Store administration
+Open `admin.html` to manage the product catalogue. Add products, upload product images, assign a department, set prices and stock, enter technical specifications, edit or remove listings. The storefront reads the catalogue from the same browser's local storage. For reliable testing, serve this folder from a local web server rather than opening the HTML files directly.
+
+**Important:** this is a browser-based demonstration. The admin page is not protected by real authentication, and catalogue data is stored only in that browser. Do not use it for a public live store or confidential business data until a secure backend, admin authentication, database and image storage have been connected.
